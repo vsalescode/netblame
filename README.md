@@ -22,6 +22,10 @@ no navegador.*
 - **Bilíngue: português e inglês.** O relatório tem um botão EN | PT, com as duas línguas no mesmo
   arquivo. Quem recebe o relatório lê no próprio idioma.
 
+## Tecnologias
+
+Python 3.10 ou superior, só com a biblioteca padrão. O `psutil` é opcional, para medir CPU, memória e tráfego. O relatório é um HTML autocontido com gráficos em SVG, e a suíte de testes usa pytest.
+
 ## Como funciona
 
 A cada ciclo (padrão: a cada segundo), tudo isto é sondado **em paralelo**:

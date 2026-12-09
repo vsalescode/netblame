@@ -22,6 +22,10 @@ and open them in a browser.*
 - **Bilingual: English and Brazilian Portuguese.** The report has an EN | PT switch, and both
   languages live in the same file. Whoever receives the report reads it in their own language.
 
+## Tech stack
+
+Python 3.10 or newer, standard library only. `psutil` is optional, for CPU, memory and traffic metrics. The report is a self-contained HTML file with SVG charts, and the test suite uses pytest.
+
 ## How it works
 
 Each cycle (default: every second), all of these are probed **in parallel**:
